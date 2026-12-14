@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SAP TM Consultant Portfolio</title>
+<meta name="claude:search" content="Animated portfolio of an SAP Transportation Management and SD functional consultant with about 6 years of experience. Features a moving shipment route, animated counters, an experience timeline for BAT, skills, integrations and a freight process flow.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+    .hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.profile-photo {
+    width: 280px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #00d4ff;
+}
+:root{--bg:#f4f7fb;--card:#fff;--ink:#0b1b33;--mut:#53627a;--line:#d8e0ec;--a:#0a7cff;--b:#00b894;--c:#ffb020;--hero1:#06142b;--hero2:#0b2a52;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070f1d;--card:#0e1c33;--ink:#e8eefb;--mut:#9fb0cc;--line:#1b2d4b;--a:#4aa3ff;--b:#2ee6b8;--c:#ffc247}}
+:root[data-theme="dark"]{--bg:#070f1d;--card:#0e1c33;--ink:#e8eefb;--mut:#9fb0cc;--line:#1b2d4b;--a:#4aa3ff;--b:#2ee6b8;--c:#ffc247}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.15;margin:0}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav .w{display:flex;gap:6px 20px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+nav b{font-family:Sora,sans-serif;margin-right:auto}nav a{color:var(--mut);text-decoration:none;font-size:.92rem}nav a:hover{color:var(--a)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.hero{background:radial-gradient(900px 400px at 80% 0,#14447f55,transparent),linear-gradient(160deg,var(--hero1),var(--hero2));color:#eaf2ff;padding:70px 0 90px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(2.3rem,6.5vw,4.4rem);font-weight:800;max-width:15ch}
+.role{font:600 clamp(1.1rem,2.6vw,1.5rem) Sora,sans-serif;color:var(--c);margin:14px 0;min-height:2em}
+.role i{display:inline-block;width:2px;height:1.1em;background:var(--c);margin-left:3px;vertical-align:-3px;animation:bl 1s steps(2) infinite}
+.hero p{max-width:58ch;color:#bcd0ee;margin:0 0 26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:600;text-decoration:none;background:var(--c);color:#06142b;margin:0 10px 10px 0;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}.btn.o{background:transparent;color:#eaf2ff;border:2px solid #ffffff55}
+.map{position:absolute;right:-40px;bottom:0;width:min(760px,100%);opacity:.9;pointer-events:none}
+.map .p{stroke-dasharray:8 10;animation:dash 24s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-400}}@keyframes bl{50%{opacity:0}}
+@keyframes ping{0%{r:5;opacity:1}100%{r:26;opacity:0}}
+.ping{animation:ping 2.4s ease-out infinite}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-top:-52px;position:relative;z-index:3}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 14px 34px #0a1f4222}
+.stat b{font:800 2.3rem Sora,sans-serif;color:var(--a);display:block}.stat span{color:var(--mut);font-size:.9rem}
+section{padding:70px 0 0}h2{font-size:clamp(1.6rem,3.5vw,2.3rem);margin-bottom:8px}.sub{color:var(--mut);margin:0 0 28px;max-width:60ch}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.on{opacity:1;transform:none}
+.bar{display:flex;height:46px;border-radius:12px;overflow:hidden;font:600 .9rem Sora,sans-serif;color:#fff}
+.bar div{display:flex;align-items:center;padding:0 16px;width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1);white-space:nowrap}
+.on .bar .tm{width:83.3%;background:linear-gradient(90deg,var(--a),#2d5bff)}.on .bar .sd{width:16.7%;background:var(--b);justify-content:center;padding:0}
+.legend{display:flex;gap:18px;flex-wrap:wrap;color:var(--mut);font-size:.9rem;margin-top:10px}
+.tl{position:relative;margin-left:10px;padding-left:34px}
+.tl:before{content:"";position:absolute;left:6px;top:6px;bottom:0;width:3px;background:linear-gradient(var(--a),var(--b));transform-origin:top;transform:scaleY(0);transition:transform 1.6s}
+.tl.on:before{transform:scaleY(1)}
+.tl .dot{position:absolute;left:-1px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:0 0 0 6px #ffb02033}
+.job{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;position:relative}
+.job h3{font-size:1.5rem}.co{color:var(--a);font-weight:600;margin:4px 0}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+.tag{font-size:.8rem;background:color-mix(in srgb,var(--a) 14%,transparent);color:var(--a);padding:4px 12px;border-radius:99px;font-weight:600}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:18px}
+.kv div{border:1px solid var(--line);border-radius:12px;padding:16px;transition:transform .25s,border-color .25s}
+.kv div:hover{transform:translateY(-4px);border-color:var(--a)}
+.kv h4{margin:0 0 6px;font:600 1rem Sora,sans-serif;color:var(--b)}.kv ul{margin:0;padding-left:17px;color:var(--mut);font-size:.93rem}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;counter-reset:s}
+.st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;position:relative;counter-increment:s;transition:.5s}
+.st:before{content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--a);color:#fff;font-weight:700;font-size:.85rem;margin-bottom:8px}
+.st.hl{border-color:var(--c);transform:translateY(-6px);box-shadow:0 12px 26px #ffb02033}
+.st b{display:block}.st small{color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chip{background:var(--card);border:1px solid var(--line);padding:8px 16px;border-radius:99px;font-weight:500;transition:.2s}
+.chip:hover{background:var(--a);color:#fff;transform:scale(1.07)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}.c h3{font-size:1.1rem;margin-bottom:10px}.c ul{margin:0;padding-left:18px;color:var(--mut)}
+.marq{overflow:hidden;border-block:1px solid var(--line);margin-top:70px;padding:14px 0;background:var(--card)}
+.marq div{display:flex;gap:46px;width:max-content;animation:mq 30s linear infinite;font:600 1rem Sora,sans-serif;color:var(--mut)}
+@keyframes mq{to{transform:translateX(-50%)}}
+footer{margin-top:80px;background:linear-gradient(160deg,var(--hero1),var(--hero2));color:#eaf2ff;padding:56px 0}
+footer a{color:var(--c)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.bar .tm{width:83.3%}.bar .sd{width:16.7%}.tl:before{transform:none}}
+@media print{nav,.map,.marq{display:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>SAP TM</b><a href="#exp">Experience</a><a href="#proc">Process</a><a href="#skills">Skills</a><a href="#int">Integrations</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+    <div class="w hero-content">
+        <div class="hero-text">
+<h1>Obulapuram Arunkumar</h1>
+<div class="role"><span id="ty"></span><i></i></div>
+<p>SAP ERP professional with about 6 years of global support and rollout experience. I design and deliver Transportation Management solutions that keep freight planned, tracked and settled, on S/4HANA.</p>
+<a class="btn" href="#exp">View experience</a><a class="btn o" href="#contact">Contact me</a>
+</div>
+<img src="C:\Users\RAJI\Downloads\New folder\images\profile.jpeg"
+     alt="My Profile Photo"
+     class="profile-photo">
+
+<svg class="map" viewBox="0 0 760 260" aria-hidden="true">
+<path class="p" id="rt" d="M10 220 C130 60 230 240 340 130 S560 30 750 110" fill="none" stroke="#4aa3ff" stroke-width="2.5"/>
+<g fill="#ffb020"><circle cx="10" cy="220" r="6"/><circle cx="340" cy="130" r="6"/><circle cx="750" cy="110" r="6"/></g>
+<g fill="none" stroke="#ffb020"><circle class="ping" cx="10" cy="220" r="5"/><circle class="ping" cx="750" cy="110" r="5" style="animation-delay:1.2s"/></g>
+<g><rect x="-14" y="-9" width="28" height="18" rx="4" fill="#00e0b0"/><circle cx="-7" cy="10" r="3.5" fill="#06142b"/><circle cx="7" cy="10" r="3.5" fill="#06142b"/>
+<animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#rt"/></animateMotion></g>
+</svg></header>
+
+<main class="w">
+<div class="stats">
+<div class="stat rv"><b data-n="6" data-s="+">0</b><span>Years in SAP ERP</span></div>
+<div class="stat rv"><b data-n="5" data-s="">0</b><span>Years SAP Transportation Mgmt</span></div>
+<div class="stat rv"><b data-n="1" data-s="">0</b><span>Year SAP Sales &amp; Distribution</span></div>
+<div class="stat rv"><b data-n="3" data-s="">0</b><span>Transport modes: road, sea, air</span></div>
+</div>
+
+<section id="exp"><h2 class="rv">Experience</h2>
+<p class="sub rv">About 6 years of SAP experience across support, rollout and implementation.</p>
+<div class="rv" style="margin-bottom:34px"><div class="bar"><div class="tm">SAP TM &middot; 5 years</div><div class="sd">SD</div></div>
+<div class="legend"><span>SAP Transportation Management: 5 years</span><span>SAP Sales &amp; Distribution: 1 year</span></div></div>
+
+<div class="tl rv"><span class="dot"></span>
+<div class="job">
+<h3>SAP TM Functional Consultant</h3>
+<div class="co">SCMYUGA Technologies Pvt Ltd (ITC Infotech) &middot; Client: British American Tobacco (BAT)</div>
+<div style="color:var(--mut)">May 2023 to present &middot; Rollout and implementation</div>
+<div class="tags"><span class="tag">S/4HANA non-embedded (sidecar)</span><span class="tag">Shipper scenario</span><span class="tag">Agile in Azure DevOps</span><span class="tag">ServiceNow</span></div>
+<p style="margin:0;color:var(--mut)">Own the design, build, testing and support of SAP TM for a global shipper, working across business, integration and technical teams.</p>
+<div class="kv">
+<div><h4>Master data and demand</h4><ul><li>Business partners, locations, lanes, modes, default routes, schedules, means of transport</li><li>Demand transfer from S/4HANA or ECC, outbound and inbound</li></ul></div>
+<div><h4>Planning</h4><ul><li>Freight unit building rules and freight unit types</li><li>Selection and planning profiles</li></ul></div>
+<div><h4>Charges and settlement</h4><ul><li>Freight agreements, calculation sheets, rate tables and scales</li><li>Settlement, calculation and charge profiles; settlement testing</li></ul></div>
+<div><h4>Integrations</h4><ul><li>Project44, Descartes, BN4L</li><li>Automated sailing schedules from P44 and carriers into TMS</li></ul></div>
+<div><h4>Delivery and support</h4><ul><li>Requirement analysis, gap-fit, design, unit testing</li><li>O2C and TM incident analysis and enhancements</li></ul></div>
+<div><h4>Collaboration</h4><ul><li>Workshops and stakeholder presentations</li><li>Guiding the team to meet deadlines</li></ul></div>
+</div></div></div>
+</section>
+
+<section id="proc"><h2 class="rv">Freight lifecycle I configure</h2><p class="sub rv">From the ERP order to the paid carrier invoice.</p>
+<div class="flow rv" id="fl">
+<div class="st"><b>Demand transfer</b><small>Orders and deliveries from S/4HANA or ECC</small></div>
+<div class="st"><b>Freight units</b><small>FUBR and freight unit types</small></div>
+<div class="st"><b>Planning</b><small>Selection and planning profiles</small></div>
+<div class="st"><b>Execution</b><small>Tracking via P44 and carriers</small></div>
+<div class="st"><b>Charges</b><small>Agreements and calculation sheets</small></div>
+<div class="st"><b>Settlement</b><small>Profiles and handover to FI</small></div>
+</div></section>
+
+<section id="skills"><h2 class="rv">Skills</h2><p class="sub rv">Hover to explore.</p>
+<div class="g">
+<div class="c rv"><h3>SAP TM core</h3><ul><li>Order management, planning, execution</li><li>Charge management and freight settlement</li><li>Business Object Builder test</li></ul></div>
+<div class="c rv"><h3>Consulting</h3><ul><li>AS-IS and TO-BE design, gap-fit documents</li><li>Workshops, design reviews, scope validation</li><li>Go-live and post-implementation support</li><li>Organizational change management</li></ul></div>
+<div class="c rv"><h3>Domain</h3><ul><li>Import and export by road, sea and air</li><li>Order-to-cash with SD</li><li>Shipper scenarios, S/4HANA 2020 and 2021</li></ul></div>
+</div></section>
+
+<section id="int"><h2 class="rv">Integrations and tools</h2><p class="sub rv">ERP to TM in sidecar and embedded setups.</p>
+<div class="chips rv"><span class="chip">SD</span><span class="chip">FI</span><span class="chip">MM</span><span class="chip">EWM</span><span class="chip">Project44</span><span class="chip">Descartes</span><span class="chip">BN4L</span><span class="chip">Azure DevOps</span><span class="chip">ServiceNow</span><span class="chip">S/4HANA 2020</span><span class="chip">S/4HANA 2021</span></div></section>
+</main>
+
+<div class="marq" aria-hidden="true"><div><span>Order Management</span><span>Freight Planning</span><span>Charge Calculation</span><span>Freight Settlement</span><span>Carrier Integration</span><span>Rollout and Support</span><span>Order Management</span><span>Freight Planning</span><span>Charge Calculation</span><span>Freight Settlement</span><span>Carrier Integration</span><span>Rollout and Support</span></div></div>
+
+<footer id="contact"><div class="w"><h2>Let's move your freight process forward</h2>
+<p>Open to SAP TM and SD rollout, enhancement and support opportunities.</p>
+<p>Email: <a href="arun311997@gmail.com">Email</a> &middot; LinkedIn: <a href="https://www.linkedin.com/in/obulapuram-arunkumar-12877b261/">Linkedin Profile</a> &middot; Phone: +91 76739 51343</p></div></footer>
+
+<script>
+(function(){
+var r=["SAP TM Functional Consultant","Transportation Management Specialist","S/4HANA Rollout and Support"],i=0,j=0,d=0,t=document.getElementById("ty");
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){t.textContent=r[0]}else{
+(function tick(){var w=r[i];j+=d?-1:1;t.textContent=w.slice(0,j);var s=d?30:60;
+if(!d&&j==w.length){d=1;s=1600}else if(d&&j==0){d=0;i=(i+1)%r.length;s=300}setTimeout(tick,s)})()}
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");
+x.target.querySelectorAll("[data-n]").forEach(c);if(x.target.dataset.n)c(x.target);io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+function c(e){if(e.done)return;e.done=1;var n=+e.dataset.n,s=e.dataset.s||"",k=0;(function f(){k++;e.textContent=Math.round(n*k/30)+s;if(k<30)setTimeout(f,40)})()}
+var st=document.querySelectorAll(".st"),h=0;setInterval(function(){st.forEach(function(x,k){x.classList.toggle("hl",k==h)});h=(h+1)%st.length},1400);
+})();
+</script>
+</body>
+</html>
